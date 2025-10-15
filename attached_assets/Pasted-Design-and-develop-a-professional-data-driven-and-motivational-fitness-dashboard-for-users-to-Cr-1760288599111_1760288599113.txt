@@ -1,0 +1,240 @@
+Design and develop a professional, data-driven, and motivational fitness dashboard for users to:
+
+Create and manage goals (Weight Loss, Weight Gain, Stay Healthy)
+
+Track daily calories based on user-entered meals
+
+Monitor progress visually
+
+Stay engaged through streaks, stats, and goals
+
+🧩 Core System Flow
+
+Profile Page
+
+Displays only personal metrics:
+
+Name, Gender, Age, Height, Current Weight
+
+Includes a Goal Creation Section (separate from personal details):
+
+Goal Type: Weight Loss / Weight Gain / Stay Healthy
+
+Target Weight: (user inputs desired goal)
+
+Limit: can reduce/increase only 5–10 kg max from current weight
+
+Duration: number of days (system can auto-calculate suggested duration based on target)
+
+Diet Type: Vegetarian / Non-Vegetarian / Vegan
+
+After goal creation → goal moves to Active Goal section in dashboard.
+
+📊 Dashboard Structure
+1️⃣ Header Section
+
+Left: Calorie Fit logo with utensils icon
+
+Right: User avatar (initials from name)
+
+Dropdown menu:
+
+Profile → navigates to profile page
+
+Logout
+
+2️⃣ Welcome Section
+
+Greeting: “Welcome back, [User Name]!”
+
+Subtext: “Here’s your fitness progress today.”
+
+Clean, minimal background, optional subtle gradient.
+
+3️⃣ Goals Overview Card
+
+Shows Active Goal:
+
+Goal Type (color-coded card):
+
+🧡 Weight Loss → orange background
+
+💙 Weight Gain → blue background
+
+🩵 Stay Healthy → teal background
+
+Diet Type (Veg/Non-Veg/Vegan)
+
+Days Remaining (X / Total Days)
+
+Daily Calorie Target (calculated automatically)
+
+Height (auto-fetched from profile)
+
+Card is clickable → opens full goal details in profile.
+
+Subtle progress animation ring around goal icon.
+
+4️⃣ Statistics Cards (Three Side-by-Side)
+🧾 Card 1: Today’s Calories
+
+Displays “Consumed / Target Calories”
+
+Status Indicator:
+
+✅ On Track
+
+⚠️ Exceeded
+
+⏳ Below Target
+
+Uses NutritionX data for calorie calculation
+
+📅 Card 2: Weekly Streak
+
+Shows “Days completed this week”
+
+Displays upward arrow icon for motivation
+
+🏆 Card 3: Badges Earned
+
+Shows total badges achieved (e.g., 12)
+
+Badge icons based on milestones (e.g., “7-day streak”, “Goal halfway done”).
+
+5️⃣ Progress Section (Four Progress Bars)
+
+Daily Calorie Goal:
+
+Calories consumed vs target
+
+Text: 1450 / 2000 kcal
+
+Weekly Consistency:
+
+Shows number of successful days in a week
+
+Example: 5 / 7 days (71%)
+
+Monthly Target:
+
+Tracks current month’s adherence
+
+Example: 18 / 30 days (60%)
+
+Goal Progress:
+
+Based on total duration and completed days
+
+Example: 12 / 30 days (40%) complete
+
+💡 Each progress bar has color-coded gradient (green for success, orange for warning, red for exceed).
+
+6️⃣ Quick Actions Section
+
+Analyze Calories (Calculator Icon)
+
+Opens modal for entering text:
+
+Fields: Breakfast / Lunch / Snacks / Dinner
+
+Each field analyzed via NutritionX API
+
+Displays: Calories, Protein, Carbs, Fat, Sugar, etc.
+
+User can click “Add to Day” → updates dashboard totals.
+
+View Insights (Trending Icon)
+
+Displays visual trends (weekly calorie charts, streak stats).
+
+My Badges (Award Icon)
+
+Displays earned milestones, badges, and rewards.
+
+🎨 UI/UX Design Guidelines
+
+Style: Premium, modern fitness look (like Fitbit/MyFitnessPal)
+
+Color Theme:
+
+Primary Green: #28A745
+
+Accent Orange / Blue / Teal for goal differentiation
+
+Background: Off-white with clean shadows
+
+Typography: Inter / Poppins / Open Sans (medium weight)
+
+Cards: Rounded corners (border-radius: 20px), smooth shadows
+
+Progress Bars: Gradient-filled, animated transitions
+
+Layout: Responsive grid (works for desktop/tablet)
+
+Micro Interactions:
+
+Hover elevation on cards
+
+Animated progress updates
+
+Subtle success/confetti animation when daily goal achieved
+
+⚙️ Backend Requirements
+
+User Data Management
+
+Fetch height, current weight from profile
+
+Store goal type, diet type, target weight, duration
+
+Goal Logic
+
+Calculate daily calorie target dynamically:
+
+For weight loss: Target = BMR - deficit (e.g., 500 kcal/day)
+For weight gain: Target = BMR + surplus (e.g., 500 kcal/day)
+
+
+Auto-update remaining days & calories each day
+
+Daily Tracking
+
+Record meal entries: Breakfast, Lunch, Snacks, Dinner
+
+Fetch nutrition details using NutritionX API
+
+Store in database (date, calories, nutrients, total)
+
+Progress Evaluation
+
+Compare consumed vs target
+
+Update daily/weekly/monthly progress
+
+Flag exceeded/under-goal days
+
+Auto-increment active streaks
+
+🧱 Deliverables
+
+Frontend UI: Responsive, interactive, professional-grade layout
+
+Backend Integration: Goal calculation, daily tracking, NutritionX API
+
+Profile → Goal Flow: Profile-based goal creation → Dashboard sync
+
+Progress Visualization: Realtime calorie progress and goal completion
+
+Clean, motivating user experience with clear data visualization
+
+✅ End Result:
+A beautifully crafted, functional, and motivating calorie tracking system that helps users:
+
+Set realistic goals
+
+Track their daily meals accurately
+
+Stay consistent
+
+Visually see progress toward a healthier lifestyle

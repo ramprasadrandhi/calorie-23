@@ -1,0 +1,128 @@
+Design a modern, clean, and engaging dashboard for a calorie tracking and diet planning website. The dashboard should clearly display user goals, daily calorie progress, streaks, and badges, while keeping the interface intuitive, visually appealing, and mobile-friendly. The user should be able to quickly see progress toward their goal and log their meals easily.
+
+1. General Design Requirements
+
+Style: Clean, modern, minimalistic, professional
+
+Primary Color: Green (#28a745)
+
+Secondary Colors: Light grays, white background, subtle gradients
+
+Typography: Easy-to-read sans-serif, clear hierarchy for headings, stats, and labels
+
+Layout: Responsive for desktop and tablet, card-based modular layout
+
+Icons: Use fitness/nutrition-themed icons (utensils, flame, plus, award)
+
+2. Dashboard Layout
+Header (Top Bar)
+
+Left: Calorie Fit Logo with utensils icon
+
+Right: Personalized greeting: "Hi, [User's Name]!"
+
+Welcome Message
+
+Text: "Welcome back, [User's Name]!"
+
+Subtext: "Here's your fitness progress today"
+
+Goals Section (New)
+
+Position: Directly below welcome message
+
+Card Components:
+
+Goal Type: Weight Loss / Weight Gain / Stay Healthy (with relevant icon)
+
+Diet Type: Veg / Non-Veg / Vegan
+
+Days Remaining: X / Y
+
+Daily Calorie Target: e.g., 1,500 kcal
+
+Optional: Mini 7-day trend graph (calories vs target) inside card
+
+Color: Distinct accent color to differentiate from stats cards
+
+Stats Cards (3 Cards in a Row)
+
+Today's Calories: e.g., 1,450 / 2,000 kcal
+
+Weekly Streak: e.g., 5 / 7 days
+
+Badges Earned: e.g., 12 badges
+
+Visual: Card-based with subtle shadows, rounded corners, and icons
+
+Progress Section
+
+Horizontal progress bars:
+
+Daily Calorie Goal – % of target consumed
+
+Weekly Consistency – % of days met target
+
+Monthly Target – % of goal completed
+
+Goal Progress – % completion toward overall goal (new bar)
+
+Color: Gradient fill matching goal type (Weight Loss = orange/green, Weight Gain = blue/green, Stay Healthy = teal/green)
+
+Tooltip on hover: Shows calories remaining, progress details
+
+Quick Actions (3 Buttons)
+
+Analyze Calories (calculator icon) – opens text input dialog for daily meals
+
+View Insights (trending up icon) – shows charts/statistics
+
+My Badges (award icon)
+
+3. UX Features
+
+Dynamic Updates:
+
+Daily calorie input updates progress bars in real-time
+
+Color changes or subtle animations when user meets/exceeds target
+
+Notifications / Feedback:
+
+Positive reinforcement when on track (“On track ✅”)
+
+Warning when exceeded (“Exceeded ⚠”)
+
+Editable Goals:
+
+Users can click “Goal Card” to change goal type, diet preference, or plan days
+
+Progress Visualization:
+
+Use mini graphs, charts, or streak icons to encourage daily engagement
+
+Responsive Design:
+
+Works seamlessly on desktop and tablet screens
+
+4. Optional Enhancements
+
+Weekly summary panel with average calories and streaks
+
+Motivational messages personalized per goal
+
+Hover tooltips on all progress bars explaining the metric
+
+Gamification elements: badges, streaks, achievements
+
+Deliverables
+
+High-fidelity UI mockup of full dashboard
+
+Component breakdown (Goal card, Stats cards, Progress bars, Quick Actions)
+
+Responsive design examples (Desktop + Tablet)
+
+Color scheme, typography, icon set, and hover/animation behaviors
+
+💡 Tip: Make the Goals section prominent but not overpowering, integrate it seamlessly with existing progress bars, and use color cues and micro-interactions to make the experience engaging and motivating.
